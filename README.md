@@ -1,6 +1,6 @@
 # Collaborative Intrusion Detection over MQTT
 
-Three branch servers detect SSH brute force locally, report to a central CTI server over MQTT, and block the same attacker across the whole network. Built and tested in a GNS3 simulation as an individual project in the ICN lab internship at Universitas Brawijaya.
+Three branch servers detect SSH brute force locally, report to a central CTI server over MQTT, and block the same attacker across the whole network. Built and tested in a GNS3 simulation as an individual project in the ICN lab internship at University of Brawijaya.
 
 Everything here runs inside a simulation. It is a study project, not production software.
 

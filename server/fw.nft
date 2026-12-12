@@ -1,0 +1,10 @@
+table inet icn {
+    set blocklist {
+        type ipv4_addr
+        flags timeout
+    }
+    chain input {
+        type filter hook input priority 0; policy accept;
+        ip saddr @blocklist tcp dport 22 reject with tcp reset
+    }
+}

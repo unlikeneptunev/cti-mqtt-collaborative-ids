@@ -1,0 +1,22 @@
+user agent-a
+topic write cti/raw/agent-a
+topic write log/agent-a
+topic read cti/validated
+
+user agent-b
+topic write cti/raw/agent-b
+topic write log/agent-b
+topic read cti/validated
+
+user agent-c
+topic write cti/raw/agent-c
+topic write log/agent-c
+topic read cti/validated
+
+user cti
+topic read cti/raw/#
+topic write cti/validated
+topic write log/cti
+
+user monitor
+topic read #
